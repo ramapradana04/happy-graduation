@@ -55,7 +55,7 @@ window.SURPRISE_CONFIG = {
     greeting: "Dear Della,",
     // One string per paragraph.
     paragraphs: [
-    "Happy Graduation, Della! ♡",
+    "Happy Graduation, Sayang! ♡",
     "You finally made it! Setelah semua perjalanan, usaha, dan hal-hal yang mungkin nggak selalu mudah, akhirnya kamu sampai juga di hari yang spesial ini.",
     "I hope you take a moment to appreciate yourself and everything you've accomplished. Kamu sudah melakukan hal yang luar biasa, and you deserve to be proud of yourself.",
     "May this new chapter bring you endless opportunities, beautiful experiences, and all the happiness you deserve. Keep shining and never stop being the wonderful person you are.",
