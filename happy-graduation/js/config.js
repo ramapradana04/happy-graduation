@@ -52,14 +52,14 @@ window.SURPRISE_CONFIG = {
     text: "A little message, specially written for you.",
     hint: "Tap the envelope to open it.",
     closeLabel: "Close the letter",
-    greeting: "Dear Della,",
+    greeting: "Dear Della Syabila Ramadanti,",
     // One string per paragraph.
     paragraphs: [
     "Happy Graduation, Sayang! ♡",
     "You finally made it! Setelah semua perjalanan, usaha, dan hal-hal yang mungkin nggak selalu mudah, akhirnya kamu sampai juga di hari yang spesial ini.",
     "I hope you take a moment to appreciate yourself and everything you've accomplished. Kamu sudah melakukan hal yang luar biasa, and you deserve to be proud of yourself.",
     "May this new chapter bring you endless opportunities, beautiful experiences, and all the happiness you deserve. Keep shining and never stop being the wonderful person you are.",
-    "Once again, congratulations, Della! I'm genuinely happy for you. ♡\u2661"
+    "Once again, congratulations, Sayang! I'm genuinely happy for you. ♡\u2661"
     ],
     signature: "\u2014 With warmest wishes, someone who's cheering for you ♡"
   },
