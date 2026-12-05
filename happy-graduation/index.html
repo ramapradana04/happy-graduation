@@ -139,7 +139,31 @@
       <p class="hint" id="letterHint" data-anim data-text="letter.hint"></p>
     </section>
 
-    <!-- SECTION 5: CLOSING -->
+    <!-- SECTION 5: THUMBELINA BOUQUET -->
+    <section id="thumbelina" class="section thumbelina" aria-labelledby="thumbelinaTitle">
+      <p class="eyebrow" data-anim> A LITTLE GIFT FOR YOU </p>
+      <h2 id="thumbelinaTitle" class="display" data-split>
+        A bouquet, just for you.
+      </h2>
+      <p class="lead" data-anim>
+        Some flowers to celebrate the beautiful person you are.
+      </p>
+
+      <div class="bouquet-stage" id="bouquetStage"
+           role="img"
+           aria-label="A hand-arranged bouquet of pink and ivory flowers, wrapped with a soft pink ribbon">
+        <div class="bouquet-glow"></div>
+        <div class="bouquet-pedestal"></div>
+        <div id="bouquetArtwork" class="bouquet-artwork"></div>
+        <div class="bouquet-petals" aria-hidden="true"></div>
+      </div>
+
+      <p class="bouquet-caption" data-anim>
+        Every little flower, picked with love. ♡
+      </p>
+    </section>
+
+    <!-- SECTION 6: CLOSING -->
     <section id="closing" class="section closing" aria-labelledby="closingTitle">
       <svg class="closing__flower" viewBox="0 0 100 100" aria-hidden="true" data-anim="bloom"><use href="#flower"/></svg>
       <h2 id="closingTitle" class="display" data-split data-text="closing.title"></h2>
@@ -159,8 +183,9 @@
   </noscript>
 
   <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
-  <script src="js/config.js"></script>
-  <script src="js/animations.js"></script>
-  <script src="js/script.js"></script>
+<script src="js/config.js"></script>
+<script src="js/thumbelina.js"></script>
+<script src="js/animations.js"></script>
+<script src="js/script.js"></script>
 </body>
 </html>

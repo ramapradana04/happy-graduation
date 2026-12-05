@@ -511,3 +511,130 @@ body {
   .loader__flower, .highlight, .scroll-cue svg, .music-btn.is-playing svg { animation: none; }
   .btn, .btn::after { transition-duration: .01s; }
 }
+
+
+/* ==========================================================
+   THUMBELINA BOUQUET
+   ========================================================== */
+
+.thumbelina {
+  position: relative;
+  overflow: hidden;
+  padding: 100px 20px 96px;
+  text-align: center;
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(231, 206, 200, .35), transparent 58%),
+    linear-gradient(180deg, #faf7f0 0%, #fffaf8 52%, #faf7f0 100%);
+}
+
+/* Darker rose so the small label is readable on ivory (was #b98a8d, about 2.9:1) */
+.thumbelina .eyebrow {
+  color: #8f6a6d;
+  font-size: .72rem;
+  letter-spacing: .22em;
+  margin-bottom: 18px;
+}
+
+.thumbelina .lead {
+  max-width: 520px;
+  margin: 18px auto 0;
+}
+
+.bouquet-stage {
+  position: relative;
+  width: min(100%, 590px);
+  /* The artwork has empty space above the flowers, so pull the stage up a little */
+  margin: -28px auto 0;
+  aspect-ratio: 1 / 1.02;
+  display: grid;
+  place-items: center;
+  isolation: isolate;
+  perspective: 1000px;
+}
+
+.bouquet-glow {
+  position: absolute;
+  width: 75%;
+  height: 75%;
+  left: 12.5%;
+  top: 12%;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(231, 190, 194, .34), transparent 68%);
+  filter: blur(12px);
+  z-index: -1;
+}
+
+.bouquet-pedestal {
+  position: absolute;
+  bottom: 5%;
+  width: 54%;
+  height: 7%;
+  border-radius: 50%;
+  background: radial-gradient(ellipse, rgba(117, 102, 92, .18), transparent 70%);
+  filter: blur(7px);
+}
+
+.bouquet-artwork {
+  position: relative;
+  width: 100%;
+  max-width: 590px;
+  transform-style: preserve-3d;
+  /* Lighter than before: the wrapping paper now has its own shadow inside the SVG */
+  filter: drop-shadow(0 10px 14px rgba(117, 102, 92, .10));
+}
+
+.bouquet-svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* Darker than before (#9b7777) so the thin italic stays legible */
+.bouquet-caption {
+  margin: 4px auto 0;
+  color: #7d5c5f;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 1.35rem;
+  font-style: italic;
+  letter-spacing: .02em;
+}
+
+.bouquet-petals {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+/* The soft ring behind the bouquet: slightly more visible, in gold */
+.bouquet-stage::after {
+  content: "";
+  position: absolute;
+  inset: 6% 6% 7%;
+  border: 1px solid rgba(198, 166, 107, .38);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  .thumbelina {
+    padding: 76px 16px 72px;
+  }
+
+  .bouquet-stage {
+    width: min(108%, 470px);
+    margin-left: -4%;
+    margin-top: -10px;
+  }
+
+  .bouquet-caption {
+    font-size: 1.2rem;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .bouquet-stage,
+  .bouquet-artwork {
+    transform: none !important;
+  }
+}

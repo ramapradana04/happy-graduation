@@ -157,7 +157,7 @@
   /* ---------- 3. Reveal sections as the visitor scrolls ---------- */
   var observer = null;
   var revealed = {};
-  var SECTION_IDS = ["celebrate", "photo", "letter", "closing"];
+  var SECTION_IDS = ["celebrate", "photo", "letter", "thumbelina", "closing"];
 
   function armObserver() {
     revealed = {};

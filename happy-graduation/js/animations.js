@@ -304,6 +304,25 @@
       reveal($("#letterHint"), { delay: 1.4, y: 0 });
     },
 
+
+    thumbelina: function () {
+      var s = $("#thumbelina");
+      if (!s) return;
+
+      if (window.ThumbelinaBouquet) {
+        window.ThumbelinaBouquet.play();
+      }
+
+      if (!hasGsap) return;
+
+      revealWords($("#thumbelinaTitle"), 0.25);
+      reveal($$(".eyebrow, .lead, .bouquet-caption", s), {
+        delay: 0.6,
+        y: 18
+      });
+    },
+
+
     closing: function () {
       var s = $("#closing");
       if (!hasGsap) return;
@@ -373,6 +392,10 @@
   /* ---------- Reset everything for "Replay" ---------- */
   function resetAll() {
     confetti.clear();
+
+    if (window.ThumbelinaBouquet) {
+      window.ThumbelinaBouquet.reset();
+    }
     if (!hasGsap) return;
     gsap.killTweensOf("#stack");
     gsap.set("#story [data-anim]", { clearProps: "all" });
